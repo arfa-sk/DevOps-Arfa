@@ -1,0 +1,24 @@
+dont use pixel
+for height vh viewport height
+for width vd 
+or uses percentages
+rem for font size
+
+
+ip dhcp pool lan1
+network 10.0.0.0 255.0.0.0
+dns 10.10.10.4 
+default router 10.10.10.0
+
+ip dhcp pool lan2
+network 20.0.0.0 255.0.0.0
+dns 20.10.10.4 
+default router 20.20.20.0
+
+black tag location
+purpe tag shows company, product....
+
+cards moving in 2 lines random with logo description and 2 badges
+
+3 docs shown ifelse depending on the package..
+chat bot fixing, dashboard stat , cal intaite/py
